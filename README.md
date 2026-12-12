@@ -12,8 +12,8 @@ No `.env` files are required—**every user simply enters their own Claude API k
 When adding the remote MCP server in the ChatGPT app:
 1. Open **ChatGPT → Settings → Connectors → Add Custom MCP Server**.
 2. Paste the MCP URL:
-   - **Streamable HTTP URL**: `https://<your-deployed-url>/mcp`
-   - **SSE URL**: `https://<your-deployed-url>/sse`
+   - **Streamable HTTP URL**: `https://ais-pre-qojvt46oa2dt3wke2m4kgp-313056502166.asia-east1.run.app/mcp`
+   - **SSE URL**: `https://ais-pre-qojvt46oa2dt3wke2m4kgp-313056502166.asia-east1.run.app/sse`
 3. In ChatGPT's **Authentication / Bearer Token (API Key)** field on the Add Connector screen, the user pastes **their own Anthropic API key** (or sets header `Authorization: Bearer <YOUR_CLAUDE_API_KEY>`).
 4. Or, if connecting with Authentication set to *None*, the user can simply tell ChatGPT in their first message:
    > *"Call `set_claude_api_key` with my key `<YOUR_KEY>`"* — and the key binds to their isolated MCP session!
