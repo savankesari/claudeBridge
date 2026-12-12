@@ -87,7 +87,7 @@ args = [
 ## Running the Standalone Server from GitHub
 
 ```bash
-git clone https://github.com/savankesari/claude-bridge-mcp.git
+git clone https://github.com/savankesari/claudeBridge.git
 cd claude-bridge-mcp
 npm install
 
