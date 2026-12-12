@@ -1,0 +1,6 @@
+{
+  "name": "ClaudeBridge MCP — AI-to-AI Self-Improvement Server",
+  "description": "Fast, secure Model Context Protocol (MCP) server and workbench enabling Codex CLI and external AI agents to query Claude models and run recursive self-improvement loops.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
